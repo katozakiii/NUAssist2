@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.NUAssist" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#2B3275</item>
+        <item name="android:statusBarColor">#2B3275</item>
+    </style>
+</resources>

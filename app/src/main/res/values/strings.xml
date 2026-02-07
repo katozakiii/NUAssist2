@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">NUAssist</string>
+    <string name="todo">TODO</string>
+    <string name="log_in">Log In</string>
+    <string name="forgot_your_password">Forgot your password?</string>
+    <string name="nu_email">NU Email</string>
+    <string name="log_in1">Log In</string>
+    <string name="password">Password</string>
+    <string name="nuassist">NUAssist</string>
+    <string name="don_t_have_an_account_yet_create_an_account">Don\'t have an account yet? Create an Account</string>
+</resources>

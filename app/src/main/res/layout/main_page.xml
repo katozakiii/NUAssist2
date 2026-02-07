@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/login_gradient">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.4"
+        android:contentDescription="@string/todo"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_building"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="0dp" />
+
+    <LinearLayout
+        android:id="@+id/loginCard"
+        android:layout_width="164dp"
+        android:layout_height="155dp"
+        android:layout_margin="30dp"
+        android:background="@drawable/rounded_card"
+        android:orientation="vertical"
+        android:padding="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.423"
+        tools:layout_editor_absoluteX="27dp">
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/loginCard"
+        android:layout_width="160dp"
+        android:layout_height="151dp"
+        android:layout_margin="30dp"
+        android:background="@drawable/rounded_card"
+        android:orientation="vertical"
+        android:padding="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.427"
+        tools:layout_editor_absoluteX="226dp"></LinearLayout>
+
+    <TextView
+        android:id="@+id/tvCreateAccount"
+        android:layout_width="137dp"
+        android:layout_height="34dp"
+        android:layout_gravity="center"
+        android:text="Campus Map"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        tools:layout_editor_absoluteX="54dp"
+        tools:layout_editor_absoluteY="482dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvCreateAccount2"
+        android:layout_width="163dp"
+        android:layout_height="39dp"
+        android:layout_gravity="center"
+        android:text="Concern Reporting"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        tools:layout_editor_absoluteX="232dp"
+        tools:layout_editor_absoluteY="482dp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/loginCard"
+        android:layout_width="381dp"
+        android:layout_height="218dp"
+        android:layout_margin="30dp"
+        android:background="@drawable/rounded_card"
+        android:orientation="vertical"
+        android:padding="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0"
+        tools:layout_editor_absoluteX="13dp">
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/loginCard"
+        android:layout_width="330dp"
+        android:layout_height="116dp"
+        android:layout_margin="30dp"
+        android:background="@drawable/rounded_card"
+        android:orientation="vertical"
+        android:padding="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.02"
+        tools:layout_editor_absoluteX="40dp">
+
+        <TextView
+            android:id="@+id/logoText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="   NuAssist"
+            android:textColor="@color/black"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
